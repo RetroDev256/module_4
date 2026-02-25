@@ -16,10 +16,10 @@ y_norm = joblib.load("y_scaler.pkl")
 # ------------------ LOAD HOLDOUT CSVs ------------------
 
 # features only (no target)
-holdout_df = pd.read_csv("holdout_mini.csv")
+holdout_df = pd.read_csv("data/holdout_mini.csv")
 
 # true answers
-answers_df = pd.read_csv("holdout_mini_answers.csv")
+answers_df = pd.read_csv("data/holdout_mini_answers.csv")
 
 # ------------------ SAME PREPROCESSING ------------------
 
@@ -79,8 +79,8 @@ pred_out = pd.DataFrame({
     "predicted": y_pred,
     "true_total": y_true
 })
-pred_out.to_csv("holdout_predictions.csv", index=False)
-print("Saved predictions to 'holdout_predictions.csv'")
+pred_out.to_csv("data/holdout_predictions.csv", index=False)
+print("Saved predictions to 'data/holdout_predictions.csv'")
 
 # Plotting predictions
 plt.figure(figsize=(8, 8), dpi=512)

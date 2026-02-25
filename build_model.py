@@ -24,7 +24,7 @@ print("Built with CUDA:", tf.test.is_built_with_cuda())
 print("GPUs:", tf.config.list_physical_devices('GPU'))
 
 # LOAD THE TRAINING DATA
-df = pd.read_csv("bikes.csv")
+df = pd.read_csv("data/bikes.csv")
 
 # ----------------------------------------------------------- PREPARATION STEPS
 

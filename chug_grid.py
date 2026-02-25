@@ -38,7 +38,7 @@ def safe_polyfit(x, y):
 # =========================
 # Load Data
 # =========================
-df = pd.read_csv("bikes.csv")
+df = pd.read_csv("data/bikes.csv")
 
 if "holiday" not in df.columns:
     raise ValueError("Column 'holiday' not found in dataset.")

@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 # =========================
 # Load CSV
 # =========================
-df = pd.read_csv("bikes.csv")
+df = pd.read_csv("data/bikes.csv")
 
 os.makedirs("plots", exist_ok=True)
 
