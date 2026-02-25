@@ -1,0 +1,6 @@
+- The holdout data contains half of november, and the holdout data goes into december
+
+- Consider combining casual and registered
+- The wind speed was reported as 0 for below 5 (impute?)
+- Shift the hour down by 5 mod 24 so we have a nice curve
+- weathersit is categorical, 4 is interesting
